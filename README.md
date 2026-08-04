@@ -1,4 +1,4 @@
-# 📦 Python: Programmazione Orientata agli Oggetti (OOP)
+# 📦 Python: Programmazione Orientata agli Oggetti
 
 
 ## Organizzazione repository
