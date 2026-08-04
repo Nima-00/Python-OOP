@@ -1,6 +1,4 @@
-# Python-OOP
-
-# 🐍 Laboratorio: Introduzione a Python
+# 📦 Python: Programmazione Orientata agli Oggetti (OOP)
 
 
 ## Organizzazione repository
